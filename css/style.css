@@ -1027,11 +1027,6 @@ footer h4 {
 
 /*list1（コースのご案内コーナー）
 ---------------------------------------------------------------------------*/
-/*冒頭の大きなロゴの飾り*/
-.logo-kazari {
-	background: url("../images/logo_kazari.svg") no-repeat left top / 70%;	/*ロゴ画像の読み込み。左上に配置し、幅は70%。*/
-}
-
 /*１枚目の写真*/
 .list1.image1 {
 	background: url("../images/c1.jpg") no-repeat center center / cover;
@@ -1046,11 +1041,6 @@ footer h4 {
 .list1.image3 {
 	background: url("../images/c3.jpg") no-repeat center center / cover;
 }
-
-/*４枚目の写真*/
-/* .list1.image4 {
-	background: url("../images/4.jpg") no-repeat center center / cover;
-} */
 
 /*ボックス１個あたり*/
 .list1 {
